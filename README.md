@@ -14,6 +14,6 @@ Testo projetos de **homebrew**, ferramentas de código aberto e **gameplays** no
 
 ## Onde acompanhar
 - **TikTok:** []()
-- **YouTube:** []()
+- **YouTube:** [PStutzzzz](https://www.youtube.com/channel/UCGTAcI4zCaVKH6M5vguC-ow)
 
 > Aviso: este perfil reúne apenas conteúdo educativo, código aberto e testes próprios, sem links para cópias piratas de jogos comerciais.
